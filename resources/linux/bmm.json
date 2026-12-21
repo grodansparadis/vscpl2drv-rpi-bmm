@@ -1,0 +1,63 @@
+{
+    "debug": false,
+    "write": false,
+    "rx-filter": "0,0,0,-,0,0,0,-",
+    "max-queue-size": 32000,
+    "interval": 60,
+    "vscp-class": 10,
+    "coding": "float",
+    "flux-unit": "tesla",
+    "angle-unit": "degree",
+    "temperature-unit": "C",
+    "index": 0,
+    "zone": 0,
+    "subzone": 0,
+    "offset": [ 0.0, 0.0, 0.0 ],
+    "declination": 0.0,
+    "temperature-correction": 0.0,
+    "accuracy": "regular",
+    "average": 1,
+    "spi-speed": 1000000,
+    "autodetect": true,
+    "autodetect-devices": [],
+    "report-errors": true,
+    "measurements": {
+        "flux-density-x": {
+            "enable": true,
+            "index": 0,
+            "guid-id": -1
+        },
+        "flux-density-y": {
+            "enable": true,
+            "index": 1,
+            "guid-id": -1
+        },
+        "flux-density-z": {
+            "enable": true,
+            "index": 2,
+            "guid-id": -1
+        },
+        "heading": {
+            "enable": true,
+            "index": 3,
+            "guid-id": -1
+        },
+        "temperature": {
+            "enable": true,
+            "index": 4,
+            "guid-id": -1
+        }
+    },
+    "sensors": [],
+    "logging": {
+        "console-enable-log": false,
+        "console-log-level": "info",
+        "console-pattern": "[vscpl2drv-rpi-bmm %c] [%^%l%$] %v",
+        "file-enable-log": true,
+        "file-log-level": "info",
+        "file-pattern": "[vscpl2drv-rpi-bmm %c] [%^%l%$] %v",
+        "file-path": "/var/log/vscp/vscpl2drv-rpi-bmm.log",
+        "file-max-size": 5242880,
+        "file-max-files": 7
+    }
+}

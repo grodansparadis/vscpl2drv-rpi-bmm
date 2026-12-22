@@ -7,6 +7,10 @@ tagged, rename **Unreleased** to the version and date, and start a new
 
 ## Unreleased
 
+## v2026.12.3-alpha - 2026-12-22
+
+First alpha: tested with simulated sensors only, not yet on a Raspberry Pi with a real sensor.
+
 - First version of the driver, made from vscpl2drv-rpi-bma: reads Bosch BMM150 and BMM350 magnetometers on Linux I²C buses (and the BMM150 on SPI devices; Raspberry Pi 32-bit and 64-bit and other Linux computers) through the kernel's i2c-dev and spidev interfaces, and sends the magnetic flux density along x, y and z, the compass heading and the chip temperature (BMM350) as VSCP measurement events (CLASS1.MEASUREMENT float, string or normalized, CLASS1.MEASUREMENT32/64, CLASS1.MEASUREZONE, CLASS2.MEASUREMENT_FLOAT or CLASS2.MEASUREMENT_STR).
 - Each chip is read with Bosch Sensortec's Sensor API for it, fetched by CMake (BSD-3-Clause, the licenses installed with the driver): BMM150 bmm150_v2.0.0 (with floating point compensation) and BMM350 v1.10.0. Bosch's accuracy presets; an average of up to 50 samples in each reading; flux density in tesla or gauss; heading in degree or radian; temperature in °C, K or °F.
 - Hard iron offset for each axis and magnetic declination, for the driver and for each sensor.
